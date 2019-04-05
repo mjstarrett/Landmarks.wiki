@@ -6,5 +6,6 @@
 
 # Please use the following citation in the bibliography/references section of your manuscript:
 
-[ADD CITATION]
+[![DOI](https://zenodo.org/badge/179758739.svg)](https://zenodo.org/badge/latestdoi/179758739)
+
 
