@@ -1,3 +1,3 @@
-About Landmarks
-Getting Started
-Citing Landmarks
+* About Landmarks
+* Getting Started
+* Citing Landmarks
