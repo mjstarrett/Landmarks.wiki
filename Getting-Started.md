@@ -2,13 +2,10 @@
 
 
 ## Open the existing Landmarks-Master unity project
-1. Open the Landmarks-Master project folder in a new instance of the supported version of Unity 3D
-2. That's it! Use the existing simpleSample_GettingStarted.unity scene or create your own new scene following the guidelines below. All the required packages for Landmarks to work should already be installed and up-to-date
+1. Fork, clone, or download the repository [here](https://github.com/mjstarrett/Landmarks)
+2. Open the project in Unity 2018.3.1f1 or later
+2. That's it! Use the existing simpleSample_GettingStarted.unity scene (Assets/Landmarks/Samples/) or create your own new scene following the guidelines below. All the required packages for Landmarks to work should already be included in the project folder.
 
-### -OR-
-
-## Create a Landmarks Unity Project from Scratch
-1. Given the recent, drastic updates to both SteamVR Plugin and VRTK, this method is not currently recommended
 
 ***
 
