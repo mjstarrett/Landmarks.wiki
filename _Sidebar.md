@@ -1,3 +1,3 @@
 * About Landmarks
-* Getting Started
-* Citing Landmarks
+* [Getting Started](https://github.com/mjstarrett/Landmarks/wiki/Getting-Started)
+* [Citing Landmarks](https://github.com/mjstarrett/Landmarks/wiki/Citing-Landmarks)
