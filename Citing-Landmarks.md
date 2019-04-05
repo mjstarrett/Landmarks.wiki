@@ -1,0 +1,10 @@
+### Citing Landmarks v2.0
+
+# Thank you for using Landmarks. We hope it has been useful in designing your virtual navigation research. While it is our hope to publish an official LandMarks paper, in the meantime, please use some variant of the following text in the methods section of your manuscript:
+
+... "The experiment and virtual environment were built in Unity 3D (Unity Technologies ApS, San Francisco, CA) using the Landmarks (CITATION) virtual reality navigation package developed by the Human Spatial Cognition laboratory at the University of Arizona and BrickOvenGames."
+
+# Please use the following citation in the bibliography/references section of your manuscript:
+
+[ADD CITATION]
+
