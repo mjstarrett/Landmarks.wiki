@@ -5,6 +5,8 @@
 ... "The experiment and virtual environment were built in Unity 3D (Unity Technologies ApS, San Francisco, CA) using the Landmarks (CITATION) virtual reality navigation package developed by the Human Spatial Cognition laboratory at the University of Arizona and BrickOvenGames."
 
 # Please use the following citation in the bibliography/references section of your manuscript:
+Starrett, M. J., Jin, Z., & Ekstrom, A. D. 2018. Landmarks version 2.0. Github repository, https://github.com/mjstarrett/Landmarks. doi:10.5281/zenodo.2630909
+
 
 [![DOI](https://zenodo.org/badge/179758739.svg)](https://zenodo.org/badge/latestdoi/179758739)
 
