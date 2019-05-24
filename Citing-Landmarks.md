@@ -6,9 +6,6 @@
 
 ## Please use the following citation in the bibliography/references section of your manuscript:
 Starrett, M. J., McAvan, A., Kyle, C. T., Stokes, J. D., Huffman, D. J., Smuda, D. N., Kolarik, B. S., Laczko, J., & Ekstrom A. D. (2019). Landmarks: A virtual reality solution for spatial navigation and memory
-experiments. Github repository, https://github.com/mjstarrett/Landmarks. doi:10.5281/zenodo.2630909
-
-
-[![DOI](https://zenodo.org/badge/179758739.svg)](https://zenodo.org/badge/latestdoi/179758739)
+experiments. Github repository, https://github.com/mjstarrett/Landmarks. [![DOI](https://zenodo.org/badge/179758739.svg)](https://zenodo.org/badge/latestdoi/179758739)
 
 
