@@ -5,9 +5,21 @@ Landmarks is an open source package for Unity3d. This github repository represen
 Over the course of my PhD, I have had to devote a substantial amount of time to learning Unity, programming my tasks, and integrating (constantly changing) emergent VR technologies into these programs (instead of reading papers, collecting data, and writing/publishing manuscripts). At the very least, my hope is that Landmarks can save other researches some of this time by providing a functioning scaffold upon which they can build their experiments. Ideally, Landmarks has the potential to become a collaborate, open source tool for researchers to build experiments using the powerful Unity3d Engine.
 
 * Landmarks is licensed under the GNU General Public License v3.0
+
 * Free packages used in Landmarks
-     * SteamVR Plugin v2.0 beta ([Github repository](https://github.com/ValveSoftware/steamvr_unity_plugin/tree/beta))
-     * VRTK ([Github forked repository](https://github.com/WildStyle69/SteamVR_Unity_Toolkit))
-     * VR Samples (Unity Asset Store)
-     * Prototype Materials Pack (Unity Asset Store)
-     * Realistic Furniture And Interior Props Pack (Unity Asset Store)
+     * SteamVR version 2.0 beta
+          * https://github.com/ValveSoftware/steamvr_unity_plugin/tree/beta
+     * VRTK 3.3 (github fork for SteamVR 2.0 compatibility)
+          * https://github.com/WildStyle69/SteamVR_Unity_Toolkit
+          * Note: VRTK 4.0 is in beta and should support SteamVR 2.0
+     * Unity Asset Store (Free Assets)
+          * Standard Assets
+          * Oculus Integration
+          * Text Mesh Pro
+          * VR Samples
+          * Low Poly Office Props - LITE
+          * Prototype Materials Pack
+          * Realistic Furniture and Interior Props Pack
+          * Ultimate Materials Lite
+     * ArrayPrefs2
+          * http://wiki.unity3d.com/index.php/ArrayPrefs2#C.23_-_PlayerPrefsX.cs
