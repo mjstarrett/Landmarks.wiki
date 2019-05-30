@@ -3,7 +3,7 @@
 
 ## Open the existing Landmarks-Master unity project
 1. Fork, clone, or download the repository [here](https://github.com/mjstarrett/Landmarks)
-2. Open the project in Unity 2018.3.1f1 or later
+2. Open the project in Unity. I do my best to stay up-to-date in using the most recent LTS release of Unity from the previous calendar year (e.g., in May of 2019 Landmarks used Unity2018.4.1f1 (LTS)). I recommend downloading UnityHub to manage versions ([getting started with UnityHub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html)).
 2. That's it! Use the existing simpleSample_GettingStarted.unity scene (Assets/Landmarks/Samples/) or create your own new scene following the guidelines below. All the required packages for Landmarks to work should already be included in the project folder.
 
 
