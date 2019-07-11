@@ -7,12 +7,11 @@ Over the course of my PhD, I have had to devote a substantial amount of time to 
 * Landmarks is licensed under the GNU General Public License v3.0
 
 * Free packages used in Landmarks
-     * SteamVR version 2.0 beta
-          * https://github.com/ValveSoftware/steamvr_unity_plugin/tree/beta
      * VRTK 3.3 (github fork for SteamVR 2.0 compatibility)
           * https://github.com/WildStyle69/SteamVR_Unity_Toolkit
           * Note: VRTK 4.0 is in beta and should support SteamVR 2.0
      * Unity Asset Store (Free Assets)
+          * SteamVR version 2.0          
           * Standard Assets
           * Oculus Integration
           * Text Mesh Pro
