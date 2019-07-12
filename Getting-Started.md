@@ -13,9 +13,10 @@
 ## Create/Prepare a virtual environment for Landmarks (Environment child gameObject of the _Landmarks_ Prefab)
 * Create a new scene
 * Delete the main camera prefab and the directional light (there's one included in the Landmarks prefab)
-     * NOTE: if using an existing scene, delete any player controllers, directional lights, cameras, etc. that 
-       are not part of the environment
 * Drag and drop the _Landmarks_ prefab (Landmarks/Prefabs/_Landmarks_.prefab)
+
+At this point, you should be able to click play in the Unity editor window. The prefab comes configured for Desktop use and includes a default welcome and ending instruction.
+
 * Populate the Environment gameObject (child of the Landmarks prefab, with filler props (non-target buildings, sidewalks, streets, trees, etc.)
      * NOTE: Don't create or place any actual navigation targets. Just aesthetics for now.
      * If you are using an existing environment, move all non-target environment objects onto the Environment 
