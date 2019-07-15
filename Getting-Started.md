@@ -101,16 +101,9 @@
 
 
 
-At this point, you should be able to click play in the Unity editor window. The prefab comes configured for Desktop use and includes a default welcome and ending instruction.
+***
 
-* Populate the Environment gameObject (child of the Landmarks prefab, with filler props (non-target buildings, sidewalks, streets, trees, etc.)
-     * NOTE: Don't create or place any actual navigation targets. Just aesthetics for now.
-     * If you are using an existing environment, move all non-target environment objects onto the Environment 
-       object
-     * You may wish to organize aspects of the environment via additional empty child gameObjects of 
-       LM_Environment (e.g., an empty "NonTargetBuildings" gameObject as a child of LM_Environment that contains 
-       any building/house/store prefabs/gameObjects that are not going to be targets for navigation/memory)
-     * **Important** - Be sure to tag all of these objects as "props" in the Inspector
+
 * Place empty game objects (or, if all your targets are identical, a blank prefab of your target object) as children of the TargetLocations gameObject.
      * **NOTE**: These are not your actual targets, but merely placeholders that facilitate Landmarks 
        ability to flexibly populate targets in predefined or randomized order (depending on your experimental 
@@ -145,14 +138,5 @@ At this point, you should be able to click play in the Unity editor window. The 
 
 
 ***
-
-## Set up your experiment (Experiment child gameObject of the `_Landmarks_` Prefab)
-* Select LM_Experiment in the Hierarchy (child of `_Landmarks_` gameObject prefab) and use the Inspector to select the desired user interface from the dropdown menu (User Interface enum on the Experiment (Script) component of LM_Experiment
-* Expand the LM_Timeline component, which reveals an ordered list of the experiment procedure. The framework functions in essentially 4 loops (practice, pre, main, and post). Each loop is represented by a gameObject by that same name.
-     * Drag and drop experiment prefabs onto any of the task loops and configure them based on the documentation 
-       for that task prefab.
-* NOTE: The `_Landmarks_` prefab comes with the NavigationTask prefab (Landmarks/Prefabs/NavigationTask.prefab) preconfigured on the MainTaskLoop. If you have followed this guide correctly, so far, you should now be able to run a basic navigation task in your scene and get output as a log file (In your project folder, you will find a file named test.log in the following path: ProjectFolder/data/tmp/test.log)
-     * This task can be moved to any of the four task loops without need for any additional changes. It can also 
-       be removed and replaced with other tasks, or have additional tasks placed on the same loop.
 
 **NOTICE** This guide is a living document. If you have any questions or issues, please let us know by emailing Mike Starrett at mjstarrett@gmail.com.
