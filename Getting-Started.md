@@ -36,16 +36,14 @@
 
 
 ## Create a Landmarks-compatible Environment from scratch (create SimpleSample_50x50.unity from a new scene)
-* *Coming Soon*
+1.  From the Unity editor window, select File > New Scene
+2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
+3.  Drag and drop the _Landmarks_ prefab (Assets/Landmarks/Prefabs/) into the hierarchy
+4.  Locate the LM_Environment GameObject, a child of our new _Landmarks_ GameObject, and expand it to view children
+5.  
 
 
-***
 
-
-## Create/Prepare a virtual environment for Landmarks (Environment child gameObject of the _Landmarks_ Prefab)
-* Create a new scene
-* Delete the main camera prefab and the directional light (there's one included in the Landmarks prefab)
-* Drag and drop the _Landmarks_ prefab (Landmarks/Prefabs/_Landmarks_.prefab)
 
 At this point, you should be able to click play in the Unity editor window. The prefab comes configured for Desktop use and includes a default welcome and ending instruction.
 
