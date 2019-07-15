@@ -70,6 +70,7 @@
                * ( 14.4,  5,   6.4)
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_Pillar material onto each cube that we just created
 
+     
      * Right click the filler_props GameObject. Select "Create Empty" and rename this new child of filler_props to "Walls"
 
           * Right click our new Walls GameObject, select "3D Object > Cube", and change the name of this GameObject to "C"
@@ -88,9 +89,14 @@
           * In the inspector window, under Transform, set the Position (0.5, 3.05, -24.5), Rotation (0, 0, 0), and Scale (49, 6, 1)
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlackWall` material onto the GameObject that we just created
 
+     
      * Right click the filler_props GameObject. Select "3D Object > Cube" and rename this new child of filler_props to "terrain"
           * Click on our new terrain GameObject and, under the Transform component, set the Scale (50, 0.01, 50)
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_MarbleFloor material onto the terrain GameObject we just created.
+
+
+
+
 
 
 
