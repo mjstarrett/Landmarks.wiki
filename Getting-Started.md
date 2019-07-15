@@ -35,7 +35,7 @@
 ***
 
 
-## Create a Landmarks-compatible Environment from scratch (create a new scene)
+## Create a Landmarks-compatible Environment from scratch (create SimpleSample_50x50.unity from a new scene)
 * *Coming Soon*
 
 
