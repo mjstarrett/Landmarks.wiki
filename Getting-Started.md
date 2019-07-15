@@ -1,10 +1,32 @@
 # Getting Started
 
 
-## Open the existing Landmarks-Master unity project
+## Get the Landmarks master project folder and open it in Unity
 1. Fork, clone, or download the repository [here](https://github.com/mjstarrett/Landmarks)
 2. Open the project in Unity. I do my best to stay up-to-date in using the most recent LTS release of Unity from the previous calendar year (e.g., in May of 2019 Landmarks used Unity2018.4.1f1 (LTS)). I recommend downloading UnityHub to manage versions ([getting started with UnityHub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html)).
-2. That's it! Use the existing simpleSample_GettingStarted.unity scene (Assets/Landmarks/Samples/) or create your own new scene following the guidelines below. All the required packages for Landmarks to work should already be included in the project folder.
+2. That's it! Play around in the prebuilt demo scene (Assets/Landmarks/Scenes/demo/demo_SimpleSample_50x50.unity) to get familiar with Landmarks and see a configured and functioning simple navigation experiment, or follow one of the tutorials below to learn how to add new tasks to an existing Landmarks-compatible environment (Assets/Landmarks/Scenes/SimpleSample_50x50.unity) or create your own new Landmarks-compatible scene from scratch using the _Landmarks_ unity prefab (Assets/Landmarks/Prefabs).
+
+
+***
+
+
+## Open a functional Navigation Experiment (demo_SimpleSample_50x50.unity)
+1.  From the Unity Editor, open Assets/Landmarks/Scenes/demo/demo_SimpleSample_50x50.unity 
+2.  *Optional* The experiment is set to operate on desktop interfaces by default. To use another interface (such as VR with the HTC Vive), use the hierarchy to navigate to the LM_Experiment GameObject (child of _Landmarks_) and select it. Click the dropdown next to "User Interface" in the inspector window and select the desired interface.
+3.  Click the "Play" button in the Unity editor window and play the game. The experiment will include a welcome message, a target-learning phase (LearnTargets), navigation to each target in a random order, and an ending message. You have just completed a simple navigation experiment. The data from sessions run in the Editor will be saved in the project folder under /data/tmp/test.log (note this file will be overwritten each time the scene is played from the editor window).
+
+
+***
+
+
+## Add new tasks to an existing Landmarks-compatible environment
+* Coming Soon *
+
+***
+
+
+## Create a Landmarks-compatible Environment from scratch (create a new scene)
+* Coming Soon *
 
 
 ***
