@@ -17,7 +17,7 @@
 
 1.  From the Unity Editor, open Assets/Landmarks/Scenes/demo/demo_SimpleSample_50x50.unity 
 
-2.  *Optional* The experiment is set to operate on desktop interfaces by default. To use another interface (such as VR with the HTC Vive), use the hierarchy to navigate to the LM_Experiment GameObject (child of _Landmarks_) and select it. Click the dropdown next to "User Interface" in the inspector window and select the desired interface.
+2.  *Optional* The experiment is set to operate on desktop interfaces by default. To use another interface (such as VR with the HTC Vive), use the hierarchy to navigate to the LM_Experiment GameObject (child of `_Landmarks_`) and select it. Click the dropdown next to "User Interface" in the inspector window and select the desired interface.
 
 3.  Click the "Play" button in the Unity editor window and play the game. The experiment will include a welcome message, a target-learning phase (LearnTargets), navigation to each target in a random order, and an ending message. You have just completed a simple navigation experiment. The data from sessions run in the Editor will be saved in the project folder under /data/tmp/test.log (note this file will be overwritten each time the scene is played from the editor window).
 
@@ -29,7 +29,7 @@
 
 1.  From the Unity Editor, open Assets/Landmarks/Scenes/SimpleSample_50x50.unity 
 
-2.  In the hierarchy, expand the parent GameObjects so the "Tasks" GameObject is visible (_Landmarks_/LM_Experiment/LM_Timeline/Tasks).
+2.  In the hierarchy, expand the parent GameObjects so the "Tasks" GameObject is visible (`_Landmarks_/LM_Experiment/LM_Timeline/Tasks`).
 
 3.  In the project window, navigate to Assets/Landmarks/Prefabs and drag the TASK_LearnTargets prefab onto the Tasks GameObject so it is placed as a child in the hierarchy window.
      * In the hierarchy, expand TASK_LearnTargets and select the ViewTargets GameObject.
@@ -52,9 +52,9 @@
 
 2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
 
-3.  Drag and drop the _Landmarks_ prefab (Assets/Landmarks/Prefabs/) into the hierarchy
+3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
 
-4.  Locate the LM_Environment GameObject, a child of our new _Landmarks_ GameObject, and expand it to view children
+4.  Locate the LM_Environment GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
 
 5.  
 
@@ -86,7 +86,7 @@ At this point, you should be able to click play in the Unity editor window. The 
      * Once finished, select all of these objects use the Inspector to tag them as "Target" and place them in 
        the "Targets" layer
      * Ensure that each of these gameObjects are outside the environment and the view of any cameras
-* In the MapTestPlaceHolders gameObject (8 children by default when using the _Landmarks_ prefab)...
+* In the MapTestPlaceHolders gameObject (8 children by default when using the `_Landmarks_` prefab)...
      * Adjust so the number of children matches TargetObjects and TargetLocations
           * If your environment has less than 8 targets, remove children (beginning with the last child) until 
             there are the same number of children as TargetObjects and/or TargetLocations
@@ -94,7 +94,7 @@ At this point, you should be able to click play in the Unity editor window. The 
             be consistent with the other children. Repeat until there are the same number of children as 
             TargetObjects and/or TargetLocations
      * Adjust the position to be just outside the environment. This allows mapTask functionality.
-* In the MapTestHighlights gameObject (8 children by default when using the _Landmarks_ prefab)...
+* In the MapTestHighlights gameObject (8 children by default when using the `_Landmarks_` prefab)...
      * Adjust so the number of children matches MapTestPlaceHolders, TargetObjects, and TargetLocations
           * If your environment has less than 8 targets, remove children (beginning with the last child) until 
             there are the same number of children as TargetObjects and/or TargetLocations
@@ -106,12 +106,12 @@ At this point, you should be able to click play in the Unity editor window. The 
 
 ***
 
-## Set up your experiment (Experiment child gameObject of the _Landmarks_ Prefab)
-* Select LM_Experiment in the Hierarchy (child of _Landmarks_ gameObject prefab) and use the Inspector to select the desired user interface from the dropdown menu (User Interface enum on the Experiment (Script) component of LM_Experiment
+## Set up your experiment (Experiment child gameObject of the `_Landmarks_` Prefab)
+* Select LM_Experiment in the Hierarchy (child of `_Landmarks_` gameObject prefab) and use the Inspector to select the desired user interface from the dropdown menu (User Interface enum on the Experiment (Script) component of LM_Experiment
 * Expand the LM_Timeline component, which reveals an ordered list of the experiment procedure. The framework functions in essentially 4 loops (practice, pre, main, and post). Each loop is represented by a gameObject by that same name.
      * Drag and drop experiment prefabs onto any of the task loops and configure them based on the documentation 
        for that task prefab.
-* NOTE: The _Landmarks_ prefab comes with the NavigationTask prefab (Landmarks/Prefabs/NavigationTask.prefab) preconfigured on the MainTaskLoop. If you have followed this guide correctly, so far, you should now be able to run a basic navigation task in your scene and get output as a log file (In your project folder, you will find a file named test.log in the following path: ProjectFolder/data/tmp/test.log)
+* NOTE: The `_Landmarks_` prefab comes with the NavigationTask prefab (Landmarks/Prefabs/NavigationTask.prefab) preconfigured on the MainTaskLoop. If you have followed this guide correctly, so far, you should now be able to run a basic navigation task in your scene and get output as a log file (In your project folder, you will find a file named test.log in the following path: ProjectFolder/data/tmp/test.log)
      * This task can be moved to any of the four task loops without need for any additional changes. It can also 
        be removed and replaced with other tasks, or have additional tasks placed on the same loop.
 
