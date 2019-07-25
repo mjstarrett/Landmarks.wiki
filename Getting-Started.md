@@ -3,7 +3,8 @@
 
 ## Get the Landmarks master project folder and open it in Unity
 
-1. Fork, clone, or download the repository [here](https://github.com/mjstarrett/Landmarks)
+1. Fork and clone or simply download the repository [here](https://github.com/mjstarrett/Landmarks)
+     * It is recommended that users fork the public repository and then clone their forked repository to a local repository. A useful guide for completing this process can be found [here](https://help.github.com/en/articles/fork-a-repo). Tracking your forked repository and the upstream repository allows you to stay up-to-date with any new developments and improvements to Landmarks.
 
 2. Open the project in Unity. I do my best to stay up-to-date in using the most recent LTS release of Unity from the previous calendar year (e.g., in May of 2019 Landmarks used Unity2018.4.1f1 (LTS)). I recommend downloading UnityHub to manage versions ([getting started with UnityHub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html))
 
