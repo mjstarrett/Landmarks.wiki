@@ -17,7 +17,7 @@
 
 1.  From the Unity Editor, open Assets/Landmarks/Scenes/demo/demo_SimpleSample_50x50.unity 
 
-2.  *Optional* The experiment is set to operate on desktop interfaces by default. To use another interface (such as VR with the HTC Vive), use the hierarchy to navigate to the LM_Experiment GameObject (child of `_Landmarks_`) and select it. Click the dropdown next to "User Interface" in the inspector window and select the desired interface.
+2.  *Optional* The experiment is set to operate on desktop interfaces by default. To use another interface (such as VR with the HTC Vive), use the hierarchy to navigate to the `LM_Experiment` GameObject (child of `_Landmarks_`) and select it. Click the dropdown next to "User Interface" in the inspector window and select the desired interface.
 
 3.  Click the "Play" button in the Unity editor window and play the game. The experiment will include a welcome message, a target-learning phase (LearnTargets), navigation to each target in a random order, and an ending message. You have just completed a simple navigation experiment. The data from sessions run in the Editor will be saved in the project folder under /data/tmp/test.log (note this file will be overwritten each time the scene is played from the editor window).
 
@@ -29,15 +29,15 @@
 
 1.  From the Unity Editor, open Assets/Landmarks/Scenes/SimpleSample_50x50.unity 
 
-2.  In the hierarchy, expand the parent GameObjects so the "Tasks" GameObject is visible (`_Landmarks_/LM_Experiment/LM_Timeline/Tasks`).
+2.  In the hierarchy, expand the parent GameObjects so the `Tasks` GameObject is visible (`_Landmarks_/LM_Experiment/LM_Timeline/Tasks`).
 
-3.  In the project window, navigate to Assets/Landmarks/Prefabs and drag the TASK_LearnTargets prefab onto the Tasks GameObject so it is placed as a child in the hierarchy window.
-     * In the hierarchy, expand TASK_LearnTargets and select the ViewTargets GameObject.
+3.  In the project window, navigate to Assets/Landmarks/Prefabs and drag the `TASK_LearnTargets` prefab onto the `Tasks` GameObject so it is placed as a child in the hierarchy window.
+     * In the hierarchy, expand `TASK_LearnTargets` and select the `ViewTargets` GameObject.
      * In the inspector window, set the "repeat" value to 1 (you can choose any integer and this will determine how many times the task will repeat practicing each target object.
 
-4.  In the project window, navigate to Assets/Landmarks/Prefabs and drag the TASK_NavigationTask prefab onto the Tasks GameObject so it is placed as a child in the hierarchy window.
-     * In the hierarchy, select TASK_NavigationTask and note the "repeat" value is set to 1 (we will leave it at 1, but you may change it to any integer you like to add blocks of navigation).
-     * In the hierarchy, expand TASK_NavigationTask and select the NavigationTrials GameObject
+4.  In the project window, navigate to Assets/Landmarks/Prefabs and drag the `TASK_NavigationTask` prefab onto the `Tasks` GameObject so it is placed as a child in the hierarchy window.
+     * In the hierarchy, select `TASK_NavigationTask` and note the "repeat" value is set to 1 (we will leave it at 1, but you may change it to any integer you like to add blocks of navigation).
+     * In the hierarchy, expand `TASK_NavigationTask` and select the `NavigationTrials` GameObject
      * In the inspector window, set the "repeat" value to 3 (we are using 3 because that is the number of targets in the scene; you can set this value to any integer and it will determine how many trials of navigation there are in each block).
 
 5.  Click the "Play" button in the Unity editor window. The scene should now operate exactly as it would if you opened the preconfigured demo scene detailed in the previous section (Assets/Landmarks/Scenes/demo/demo_SimpleSample_50x50.unity).
@@ -54,14 +54,14 @@
 
 3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
 
-4.  Locate the LM_Environment GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
+4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
 
 5.  Populate the environment with filler props
 
-     * Right click the filler_props GameObject. Select "Create Empty" and rename this new child of filler_props to "NonTargetProps"
-          * Right click our new NonTargetProps GameObject and select "3D Object > Cube"
-               * Click on our new Cube GameObject and, under the Transform component, set the Position (-12.5, 5, 13.8) and Scale (5, 10, 5)
-          * Right click the Cube object we just created and select "Duplicate" (repeat this process until there are 5 copies)
+     * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
+          * Right click our new `NonTargetProps` GameObject and select "3D Object > Cube"
+               * Click on our new `Cube` GameObject and, under the Transform component, set the Position (-12.5, 5, 13.8) and Scale (5, 10, 5)
+          * Right click the `Cube` object we just created and select "Duplicate" (repeat this process until there are 5 copies)
           * In the inspector, under Transform, set the Position of each cube GameObject (functionally, these GameObjects can be located anywhere in the environment)
                * (  0.7,  5,  21.2)
                * ( -4.1,  5,  -9.7)
@@ -71,8 +71,8 @@
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_Pillar material onto each cube that we just created
 
      
-     * Right click the filler_props GameObject. Select "Create Empty" and rename this new child of filler_props to "Walls"
-          * Right click our new Walls GameObject, select "3D Object > Cube", and change the name of this GameObject to "C"
+     * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of filler_props to "Walls"
+          * Right click our new `Walls` GameObject, select "3D Object > Cube", and change the name of this GameObject to "C"
                * In the inspector window, under Transform, set the Position (0.5, 3.05, 24.5), Rotation (0, 0, 0), and Scale (49, 6, 1)
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_CyanWall` material onto the GameObject that we just created
 
@@ -90,8 +90,8 @@
 
      
      * Right click the filler_props GameObject. Select "3D Object > Cube" and rename this new child of filler_props to "terrain"
-          * Click on our new terrain GameObject and, under the Transform component, set the Scale (50, 0.01, 50)
-          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_MarbleFloor material onto the terrain GameObject we just created.
+          * Click on our new `terrain` GameObject and, under the Transform component, set the Scale (50, 0.01, 50)
+          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MarbleFloor` material onto the terrain GameObject we just created.
 
 
 
