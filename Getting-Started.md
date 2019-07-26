@@ -53,16 +53,25 @@
 ![](https://i.imgur.com/d6zJ33v.png)
 
 2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
+![](https://i.imgur.com/m3W6LA6.png)
 
 3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
+![](https://i.imgur.com/wafSPEg.png)
 
 4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
+![](https://i.imgur.com/ZuYkHXj.png)
 
 5.  Populate the environment with filler props
 
      * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
+![](https://i.imgur.com/TZgNAK0.png)
+
           * Right click our new `NonTargetProps` GameObject and select "3D Object > Cube"
+![](https://i.imgur.com/szwtt53.png)
+
                * Click on our new `Cube` GameObject and, under the Transform component, set the Position (-12.5, 5, 13.8) and Scale (5, 10, 5)
+![](https://i.imgur.com/CkTHzF0.png)
+
           * Right click the `Cube` object we just created and select "Duplicate" (repeat this process until there are 5 copies)
           * In the inspector, under Transform, set the Position of each cube GameObject (functionally, these GameObjects can be located anywhere in the environment)
                * (  0.7,  5,  21.2)
