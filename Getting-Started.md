@@ -73,12 +73,11 @@
 ![](https://i.imgur.com/CkTHzF0.png)
 
           * Right click the `Cube` object we just created and select "Duplicate" (repeat this process until there are 5 copies)
+![](https://i.imgur.com/Kl4WTYv.png)
+
           * In the inspector, under Transform, set the Position of each cube GameObject (functionally, these GameObjects can be located anywhere in the environment)
-               * (  0.7,  5,  21.2)
-               * ( -4.1,  5,  -9.7)
-               * ( 16.0,  5,  -4.3)
-               * (-12.5,  5, -21.0)
-               * ( 14.4,  5,   6.4)
+![](https://i.imgur.com/Clul3D5.png) ![](https://i.imgur.com/qN7yPRG.png) ![](https://i.imgur.com/tPXHePc.png) ![](https://i.imgur.com/Ulg0Sox.png) ![](https://i.imgur.com/BYck1i0.png)
+
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_Pillar material onto each cube that we just created
 
      
