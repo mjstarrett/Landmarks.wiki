@@ -50,6 +50,7 @@
 ## Create a Landmarks-compatible Environment from scratch (create SimpleSample_50x50.unity from a new scene)
 
 1.  From the Unity editor window, select File > New Scene
+![](https://i.imgur.com/d6zJ33v.png)
 
 2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
 
