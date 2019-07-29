@@ -13,7 +13,7 @@
 ![](https://i.imgur.com/ZuYkHXj.png)
 
 5.  Populate the environment with filler props
-     * click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
+     * Click on the existing `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
 ![](https://i.imgur.com/TZgNAK0.png)
 
           * Right click our new `NonTargetProps` GameObject and select "3D Object > Cube"
@@ -60,13 +60,37 @@
 
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlackWall` material onto the GameObject that we just created
 
-     * Right click the filler_props GameObject. Select "3D Object > Cube" and rename this new child of filler_props to "terrain"
+     * Right click the filler_props GameObject. Select "3D Object > Cube" and rename this new child of `filler_props` to "terrain"
 
-          * Click on our new `terrain` GameObject and, under the Transform component, set the Scale (50, 0.01, 50)
+          * In the inspector window, set the values for the Transform component of the `terrain` GameObject
+![](https://i.imgur.com/SMv20qN.png)
 
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MarbleFloor` material onto the terrain GameObject we just created.
 
 6.  Create target objects for navigation and other tasks
+
+     * Right-click on the existing `TargetObjects` GameObject, select "3D Object > Sphere", and rename this new child "Red Sphere"
+
+          * In the inspector window, set the values for the Transform component of the `Red Sphere` GameObject
+![](https://i.imgur.com/AkZWjfE.png)
+
+          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_RedSphere` material onto the `Red Sphere` GameObject in the hierarchy.
+
+     * Right-click on the existing `TargetObjects` GameObject, select "3D Object > Capsule", and rename this new child "Blue Capsule"
+
+          * In the inspector window, set the values for the Transform component of the `Blue Capsule` GameObject
+![](https://i.imgur.com/WzCJlc0.png)
+
+          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlueCapsule` material onto the `Blue Capsule` GameObject in the hierarchy.
+
+     * Right-click on the existing `TargetObjects` GameObject, select "3D Object > Cylinder", and rename this new child "Green Cylinder"
+
+          * In the inspector window, set the values for the Transform component of the `Green Cylinder` GameObject
+![](https://i.imgur.com/s1DhGms.png)
+
+          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_GreenCylinder` material onto the `Green Cylinder` GameObject in the hierarchy.
+
+     * **NOTE:** Using the transforms provided, the target objects will appear far outside the environment in the Scene view. This is because the parent, `TargetObjects`, has a z-value for position of 600, which places any objects effectively 600m from the origin in world space.
 
 7.  Specify the possible locations for target objects within the environment (random assignment of target locations to target objects, if desired)
 
