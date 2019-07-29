@@ -12,7 +12,7 @@
 ### 4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
 ![](https://i.imgur.com/ZuYkHXj.png)
 
-### 5.  Populate the environment with filler props
+5.  Populate the environment with filler props
      * click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
 
 ![](https://i.imgur.com/TZgNAK0.png)
