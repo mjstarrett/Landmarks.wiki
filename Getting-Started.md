@@ -22,8 +22,12 @@
 2.  *Optional* The experiment is set to operate on desktop interfaces by default. To use another interface (such as VR with the HTC Vive), use the hierarchy to navigate to the `LM_Experiment` GameObject (child of `_Landmarks_`) and select it. Click the dropdown next to "User Interface" in the inspector window and select the desired interface.
 ![](https://i.imgur.com/FvK2Kxn.png)
 
-3.  Click the "Play" button in the Unity editor window and play the game. The experiment will include a welcome message, a target-learning phase (LearnTargets), navigation to each target in a random order, and an ending message. You have just completed a simple navigation experiment. The data from sessions run in the Editor will be saved in the project folder under /data/tmp/test.log (note this file will be overwritten each time the scene is played from the editor window).
-![](https://i.imgur.com/KnE6xdg.png) ![](https://i.imgur.com/XuJFX0e.png)
+3.  Click the "Play" button in the Unity editor window and play the game. The experiment will include a welcome message, a target-learning phase (LearnTargets), navigation to each target in a random order, and an ending message. You have just completed a simple navigation experiment. 
+![](https://i.imgur.com/KnE6xdg.png) 
+
+4.  The data from sessions run in the Editor will be saved in the project folder under /data/tmp/test.log (note this file will be overwritten each time the scene is played from the editor window).
+![](https://i.imgur.com/XuJFX0e.png)
+
 
 ***
 
