@@ -22,7 +22,7 @@
 
 ![](https://i.imgur.com/TZgNAK0.png)
 
-          * Right click our new `NonTargetProps` GameObject and select "3D Object > Cube"
+          * Right click our new `NonTargetProps` GameObject and select 3D Object > Cube
 
 ![](https://i.imgur.com/szwtt53.png)
 
