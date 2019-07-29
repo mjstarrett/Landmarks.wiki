@@ -14,7 +14,7 @@
 
 ### 5.  Populate the environment with filler props
 
-     * #### Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
+     ####* click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
 
 ![](https://i.imgur.com/TZgNAK0.png)
 
