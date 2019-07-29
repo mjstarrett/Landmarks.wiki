@@ -99,4 +99,7 @@
 
 8.  Create a row of placeholder objects (Facilitates any task where target objects are removed from the environment and placed outside it, such as `TASK_Mappit`)
 
+     * Right click on the `MapTestPlaceHolders` GameObject and select "Create Empty". Repeat this process two more times so that there are three children of `MapTestPlaceHolders` (one for each child of `TargetObjects`). Rename these GameObjects, "PlaceHolder01", "PlaceHolder02", and "PlaceHolder03", respectively. Use the following values for the Transform component of each object.
+![](https://i.imgur.com/fPemOXQ.png) ![](https://i.imgur.com/yclqQCH.png) ![](https://i.imgur.com/uTZlCY5.png)
+
 9.  Specify locations in the environment where the player will be spawned (i.e., starting locations)
