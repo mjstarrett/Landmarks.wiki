@@ -43,15 +43,12 @@
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "M"
                * In the inspector window, under Transform, set the Position (25.5, 3.05, 0), Rotation (0, 90, 0), and Scale (50, 6, 1)
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MagentaWall` material onto the GameObject that we just created
-
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "Y"
                * In the inspector window, under Transform, set the Position (-24.5, 3.05, 0), Rotation (0, 90, 0), and Scale (50, 6, 1)
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_YellowWall` material onto the GameObject that we just created
-
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "K"
                * In the inspector window, under Transform, set the Position (0.5, 3.05, -24.5), Rotation (0, 0, 0), and Scale (49, 6, 1)
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlackWall` material onto the GameObject that we just created
-
      * Right click the filler_props GameObject. Select "3D Object > Cube" and rename this new child of filler_props to "terrain"
           * Click on our new `terrain` GameObject and, under the Transform component, set the Scale (50, 0.01, 50)
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MarbleFloor` material onto the terrain GameObject we just created.
