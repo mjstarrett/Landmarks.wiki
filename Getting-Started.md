@@ -1,6 +1,3 @@
-# Getting Started
-
-
 ## Get the Landmarks master project folder and open it in Unity
 
 1. Fork and clone or simply download the repository [here](https://github.com/mjstarrett/Landmarks)
@@ -13,6 +10,11 @@
 
 ***
 
+
+## Other tutorials for getting started with Landmarks
+• Open a functional Navigation Experiment (demo_SimpleSample_50x50.unity)
+• Add new tasks to an existing Landmarks-compatible environment (create demo_SimpleSample_50x50.unity from SimpleSample_50x50.unity)
+• Create a Landmarks-compatible Environment from scratch (create SimpleSample_50x50.unity from a new scene)
 
 ## Open a functional Navigation Experiment (demo_SimpleSample_50x50.unity)
 
