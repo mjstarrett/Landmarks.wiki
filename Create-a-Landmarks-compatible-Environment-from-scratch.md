@@ -20,7 +20,6 @@
 ![](https://i.imgur.com/szwtt53.png)
 
                * Click on our new `Cube` GameObject and, under the Transform component, set the Position (-12.5, 5, 13.8) and Scale (5, 10, 5)
-
 ![](https://i.imgur.com/CkTHzF0.png)
 
           * Right click the `Cube` object we just created and select "Duplicate" (repeat this process until there are 5 copies)
