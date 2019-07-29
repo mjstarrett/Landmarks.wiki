@@ -1,5 +1,5 @@
 ## Objective: Recreate the SimpleSample_50x50.unity scene from a New Scene using only the Unity Editor
-
+> sertgaf
 1.  From the Unity editor window, select File > New Scene
 
 ![](https://i.imgur.com/d6zJ33v.png)
