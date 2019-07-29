@@ -54,45 +54,10 @@
           * Click on our new `terrain` GameObject and, under the Transform component, set the Scale (50, 0.01, 50)
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MarbleFloor` material onto the terrain GameObject we just created.
 
+6.  Create target objects for navigation and other tasks
 
+7.  Specify the possible locations for target objects within the environment (random assignment of target locations to target objects, if desired)
 
+8.  Create a row of placeholder objects (Facilitates any task where target objects are removed from the environment and placed outside it, such as `TASK_Mappit`)
 
-
-
-
-
-
-***
-
-
-* Place empty game objects (or, if all your targets are identical, a blank prefab of your target object) as children of the TargetLocations gameObject.
-     * **NOTE**: These are not your actual targets, but merely placeholders that facilitate Landmarks 
-       ability to flexibly populate targets in predefined or randomized order (depending on your experimental 
-       design/needs) targets in the environment
-     * Ensure that the empty or placeholder object has the correct Transform (local position and rotation) that 
-       you want the populated target to have when the experiment begins (this is why it is good to use an empty 
-       target prefab)
-     * Select all of your TargetLocations children and add them to the "Targets" Layer in the inspector
-     * Be sure that each of these objects has a unique name or Landmarks will throw errors when populating 
-       targets
-* Add gameObjects that will serve as navigation/memory targets as children of the "TargetObjects" gameObject.
-     * If using an existing environment, make your target gameObjects children of the TargetObjects gameObject
-     * Once finished, select all of these objects use the Inspector to tag them as "Target" and place them in 
-       the "Targets" layer
-     * Ensure that each of these gameObjects are outside the environment and the view of any cameras
-* In the MapTestPlaceHolders gameObject (8 children by default when using the `_Landmarks_` prefab)...
-     * Adjust so the number of children matches TargetObjects and TargetLocations
-          * If your environment has less than 8 targets, remove children (beginning with the last child) until 
-            there are the same number of children as TargetObjects and/or TargetLocations
-          * If your environment has more than 8 targets, duplicate the last child and adjust it's transform to 
-            be consistent with the other children. Repeat until there are the same number of children as 
-            TargetObjects and/or TargetLocations
-     * Adjust the position to be just outside the environment. This allows mapTask functionality.
-* In the MapTestHighlights gameObject (8 children by default when using the `_Landmarks_` prefab)...
-     * Adjust so the number of children matches MapTestPlaceHolders, TargetObjects, and TargetLocations
-          * If your environment has less than 8 targets, remove children (beginning with the last child) until 
-            there are the same number of children as TargetObjects and/or TargetLocations
-          * If your environment has more than 8 targets, duplicate the last child and adjust it's transform to 
-            be consistent with the other children. Repeat until there are the same number of children as 
-            TargetObjects and/or TargetLocations
-     * Ensure that each of these gameObjects are outside the environment and the view of any cameras
+9.  Specify locations in the environment where the player will be spawned (i.e., starting locations)
