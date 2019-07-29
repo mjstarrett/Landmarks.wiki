@@ -13,7 +13,6 @@
 ![](https://i.imgur.com/ZuYkHXj.png)
 
 ### 5.  Populate the environment with filler props
-
      * click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
 ![](https://i.imgur.com/TZgNAK0.png)
 
