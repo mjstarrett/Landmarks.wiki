@@ -1,4 +1,4 @@
-## Objective: Open and run the demo_SimpmleSample_50x50.unity scene
+## Objective: Open and run the demo_SimpleSample_50x50.unity scene
 
 1.  From the Unity Editor, use the Project window to open Assets/Landmarks/Scenes/demo/demo_SimpleSample_50x50.unity 
 ![](https://i.imgur.com/IOSEETW.png)
