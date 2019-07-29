@@ -27,11 +27,7 @@
 ![](https://i.imgur.com/Kl4WTYv.png)
 
           * In the inspector, under Transform, set the Position of each cube GameObject (functionally, these GameObjects can be located anywhere in the environment)
-![](https://i.imgur.com/Clul3D5.png) 
-![](https://i.imgur.com/qN7yPRG.png) 
-![](https://i.imgur.com/tPXHePc.png) 
-![](https://i.imgur.com/Ulg0Sox.png) 
-![](https://i.imgur.com/BYck1i0.png)
+![](https://i.imgur.com/Clul3D5.png) ![](https://i.imgur.com/qN7yPRG.png) ![](https://i.imgur.com/tPXHePc.png) ![](https://i.imgur.com/Ulg0Sox.png) ![](https://i.imgur.com/BYck1i0.png)
 
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_Pillar material onto each cube that we just created
      * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of filler_props to "Walls"
