@@ -103,3 +103,6 @@
 ![](https://i.imgur.com/fPemOXQ.png) ![](https://i.imgur.com/yclqQCH.png) ![](https://i.imgur.com/uTZlCY5.png)
 
 9.  Specify locations in the environment where the player will be spawned (i.e., starting locations)
+
+     * Right click on the `NavigationStartingLocations` GameObject and select "Create Empty". Repeat this process two more times so that there are three children of `NavigationStartingLocations` (one for each child of `TargetObjects`). Rename these GameObjects, "StartLoc01", "StartLoc02", and "StartLoc03", respectively. Use the following values for the Transform component of each object.
+![](https://i.imgur.com/axwKEpS.png) ![](https://i.imgur.com/0xVaIWk.png) ![](https://i.imgur.com/znC1ZF3.png)
