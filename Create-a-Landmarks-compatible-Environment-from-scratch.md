@@ -106,3 +106,5 @@
 
      * Right click on the `NavigationStartingLocations` GameObject and select "Create Empty". Repeat this process two more times so that there are three children of `NavigationStartingLocations` (one for each child of `TargetObjects`). Rename these GameObjects, "StartLoc01", "StartLoc02", and "StartLoc03", respectively. Use the following values for the Transform component of each object.
 ![](https://i.imgur.com/axwKEpS.png) ![](https://i.imgur.com/0xVaIWk.png) ![](https://i.imgur.com/znC1ZF3.png)
+
+### Congratulations! You have just created your first Landmarks-compatible scene! If you hit play in the Unity Editor, you will be able to see the pre-configured welcome and goodbye instruction messages. You can follow the same steps in this tutorial to create your own unique Landmarks-compatible environment. You can also practice more with this environment by checking out our tutorial on adding 
