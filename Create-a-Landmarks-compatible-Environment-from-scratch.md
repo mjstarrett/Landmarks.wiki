@@ -34,28 +34,28 @@
 
           * Right click our new `Walls` GameObject, select "3D Object > Cube", and change the name of this GameObject to "C"
 
-               * In the inspector window, set the values for the Transform component of C
+               * In the inspector window, set the values for the Transform component of the `C` GameObject
 ![](https://i.imgur.com/3tqmm5k.png)
 
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_CyanWall` material onto the GameObject that we just created
 
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "M"
 
-               * In the inspector window, set the values for the Transform component of M
+               * In the inspector window, set the values for the Transform component of the `M` GameObject
 ![](https://i.imgur.com/BLjrpAA.png)
 
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MagentaWall` material onto the GameObject that we just created
 
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "Y"
 
-               * In the inspector window, set the values for the Transform component of Y
+               * In the inspector window, set the values for the Transform component of the `Y` GameObject
 ![](https://i.imgur.com/u9mwHbw.png)
 
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_YellowWall` material onto the GameObject that we just created
 
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "K"
 
-               * In the inspector window, set the values for the Transform component of K
+               * In the inspector window, set the values for the Transform component of the `K` GameObject
 ![](https://i.imgur.com/zsCwjUL.png)
 
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlackWall` material onto the GameObject that we just created
