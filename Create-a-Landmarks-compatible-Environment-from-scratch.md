@@ -1,24 +1,20 @@
 ## Objective: Recreate the SimpleSample_50x50.unity scene from a New Scene using only the Unity Editor
 
 ### 1.  From the Unity editor window, select File > New Scene
-
 ![](https://i.imgur.com/d6zJ33v.png)
 
-2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
-
+### 2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
 ![](https://i.imgur.com/m3W6LA6.png)
 
-3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
-
+### 3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
 ![](https://i.imgur.com/wafSPEg.png)
 
-4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
-
+### 4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
 ![](https://i.imgur.com/ZuYkHXj.png)
 
-5.  Populate the environment with filler props
+### 5.  Populate the environment with filler props
 
-     * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
+     * #### Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
 
 ![](https://i.imgur.com/TZgNAK0.png)
 
