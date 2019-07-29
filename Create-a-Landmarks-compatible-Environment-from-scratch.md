@@ -1,15 +1,15 @@
 ## Objective: Recreate the SimpleSample_50x50.unity scene from a New Scene using only the Unity Editor
 
-### 1.  From the Unity editor window, select File > New Scene
+1.  From the Unity editor window, select File > New Scene
 ![](https://i.imgur.com/d6zJ33v.png)
 
-### 2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
+2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
 ![](https://i.imgur.com/m3W6LA6.png)
 
-### 3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
+3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
 ![](https://i.imgur.com/wafSPEg.png)
 
-### 4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
+4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
 ![](https://i.imgur.com/ZuYkHXj.png)
 
 5.  Populate the environment with filler props
@@ -24,23 +24,16 @@
 ![](https://i.imgur.com/CkTHzF0.png)
 
           * Right click the `Cube` object we just created and select "Duplicate" (repeat this process until there are 5 copies)
-
 ![](https://i.imgur.com/Kl4WTYv.png)
 
           * In the inspector, under Transform, set the Position of each cube GameObject (functionally, these GameObjects can be located anywhere in the environment)
-
 ![](https://i.imgur.com/Clul3D5.png) 
-
 ![](https://i.imgur.com/qN7yPRG.png) 
-
 ![](https://i.imgur.com/tPXHePc.png) 
-
 ![](https://i.imgur.com/Ulg0Sox.png) 
-
 ![](https://i.imgur.com/BYck1i0.png)
 
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_Pillar material onto each cube that we just created
-
      
      * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of filler_props to "Walls"
           * Right click our new `Walls` GameObject, select "3D Object > Cube", and change the name of this GameObject to "C"
@@ -59,7 +52,6 @@
                * In the inspector window, under Transform, set the Position (0.5, 3.05, -24.5), Rotation (0, 0, 0), and Scale (49, 6, 1)
                * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlackWall` material onto the GameObject that we just created
 
-     
      * Right click the filler_props GameObject. Select "3D Object > Cube" and rename this new child of filler_props to "terrain"
           * Click on our new `terrain` GameObject and, under the Transform component, set the Scale (50, 0.01, 50)
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MarbleFloor` material onto the terrain GameObject we just created.
