@@ -1,3 +1,5 @@
+## Objective: Recreate the SimpleSample_50x50.unity scene from scratch using the Unity Editor and a new Scene
+
 1.  From the Unity editor window, select File > New Scene
 ![](https://i.imgur.com/d6zJ33v.png)
 
