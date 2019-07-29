@@ -23,7 +23,6 @@
 ![](https://i.imgur.com/TZgNAK0.png)
 
           * Right click our new `NonTargetProps` GameObject and select "3D Object > Cube"
-
 ![](https://i.imgur.com/szwtt53.png)
 
                * Click on our new `Cube` GameObject and, under the Transform component, set the Position (-12.5, 5, 13.8) and Scale (5, 10, 5)
