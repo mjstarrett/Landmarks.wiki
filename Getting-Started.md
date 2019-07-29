@@ -12,11 +12,11 @@
 
 
 ## Other tutorials for getting started with Landmarks
-• [Open a functional Navigation Experiment (demo_SimpleSample_50x50.unity)](https://github.com/mjstarrett/Landmarks/wiki/Open-a-functional-Navigation-Experiment)
+• [Open a functional Navigation Experiment](https://github.com/mjstarrett/Landmarks/wiki/Open-a-functional-Navigation-Experiment)
 
-• [Add new tasks to an existing Landmarks-compatible environment (create demo_SimpleSample_50x50.unity from SimpleSample_50x50.unity)](https://github.com/mjstarrett/Landmarks/wiki/Add-new-tasks-to-an-existing-Landmarks-compatible-environment)
+• [Add new tasks to an existing Landmarks-compatible environment](https://github.com/mjstarrett/Landmarks/wiki/Add-new-tasks-to-an-existing-Landmarks-compatible-environment)
 
-• [Create a Landmarks-compatible Environment from scratch (create SimpleSample_50x50.unity from a new scene)](https://github.com/mjstarrett/Landmarks/wiki/Create-a-Landmarks-compatible-Environment-from-scratch)
+• [Create a Landmarks-compatible Environment from scratch](https://github.com/mjstarrett/Landmarks/wiki/Create-a-Landmarks-compatible-Environment-from-scratch)
 
 
 ***
