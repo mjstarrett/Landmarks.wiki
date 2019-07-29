@@ -1,1 +1,96 @@
-a
+1.  From the Unity editor window, select File > New Scene
+![](https://i.imgur.com/d6zJ33v.png)
+
+2.  Delete everything from the scene's hierarchy (Main Camera and Directional Light)
+![](https://i.imgur.com/m3W6LA6.png)
+
+3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
+![](https://i.imgur.com/wafSPEg.png)
+
+4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
+![](https://i.imgur.com/ZuYkHXj.png)
+
+5.  Populate the environment with filler props
+
+     * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
+![](https://i.imgur.com/TZgNAK0.png)
+
+          * Right click our new `NonTargetProps` GameObject and select "3D Object > Cube"
+![](https://i.imgur.com/szwtt53.png)
+
+               * Click on our new `Cube` GameObject and, under the Transform component, set the Position (-12.5, 5, 13.8) and Scale (5, 10, 5)
+![](https://i.imgur.com/CkTHzF0.png)
+
+          * Right click the `Cube` object we just created and select "Duplicate" (repeat this process until there are 5 copies)
+![](https://i.imgur.com/Kl4WTYv.png)
+
+          * In the inspector, under Transform, set the Position of each cube GameObject (functionally, these GameObjects can be located anywhere in the environment)
+![](https://i.imgur.com/Clul3D5.png) ![](https://i.imgur.com/qN7yPRG.png) ![](https://i.imgur.com/tPXHePc.png) ![](https://i.imgur.com/Ulg0Sox.png) ![](https://i.imgur.com/BYck1i0.png)
+
+          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_Pillar material onto each cube that we just created
+
+     
+     * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of filler_props to "Walls"
+          * Right click our new `Walls` GameObject, select "3D Object > Cube", and change the name of this GameObject to "C"
+               * In the inspector window, under Transform, set the Position (0.5, 3.05, 24.5), Rotation (0, 0, 0), and Scale (49, 6, 1)
+               * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_CyanWall` material onto the GameObject that we just created
+
+          * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "M"
+               * In the inspector window, under Transform, set the Position (25.5, 3.05, 0), Rotation (0, 90, 0), and Scale (50, 6, 1)
+               * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MagentaWall` material onto the GameObject that we just created
+
+          * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "Y"
+               * In the inspector window, under Transform, set the Position (-24.5, 3.05, 0), Rotation (0, 90, 0), and Scale (50, 6, 1)
+               * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_YellowWall` material onto the GameObject that we just created
+
+          * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "K"
+               * In the inspector window, under Transform, set the Position (0.5, 3.05, -24.5), Rotation (0, 0, 0), and Scale (49, 6, 1)
+               * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlackWall` material onto the GameObject that we just created
+
+     
+     * Right click the filler_props GameObject. Select "3D Object > Cube" and rename this new child of filler_props to "terrain"
+          * Click on our new `terrain` GameObject and, under the Transform component, set the Scale (50, 0.01, 50)
+          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MarbleFloor` material onto the terrain GameObject we just created.
+
+
+
+
+
+
+
+
+
+***
+
+
+* Place empty game objects (or, if all your targets are identical, a blank prefab of your target object) as children of the TargetLocations gameObject.
+     * **NOTE**: These are not your actual targets, but merely placeholders that facilitate Landmarks 
+       ability to flexibly populate targets in predefined or randomized order (depending on your experimental 
+       design/needs) targets in the environment
+     * Ensure that the empty or placeholder object has the correct Transform (local position and rotation) that 
+       you want the populated target to have when the experiment begins (this is why it is good to use an empty 
+       target prefab)
+     * Select all of your TargetLocations children and add them to the "Targets" Layer in the inspector
+     * Be sure that each of these objects has a unique name or Landmarks will throw errors when populating 
+       targets
+* Add gameObjects that will serve as navigation/memory targets as children of the "TargetObjects" gameObject.
+     * If using an existing environment, make your target gameObjects children of the TargetObjects gameObject
+     * Once finished, select all of these objects use the Inspector to tag them as "Target" and place them in 
+       the "Targets" layer
+     * Ensure that each of these gameObjects are outside the environment and the view of any cameras
+* In the MapTestPlaceHolders gameObject (8 children by default when using the `_Landmarks_` prefab)...
+     * Adjust so the number of children matches TargetObjects and TargetLocations
+          * If your environment has less than 8 targets, remove children (beginning with the last child) until 
+            there are the same number of children as TargetObjects and/or TargetLocations
+          * If your environment has more than 8 targets, duplicate the last child and adjust it's transform to 
+            be consistent with the other children. Repeat until there are the same number of children as 
+            TargetObjects and/or TargetLocations
+     * Adjust the position to be just outside the environment. This allows mapTask functionality.
+* In the MapTestHighlights gameObject (8 children by default when using the `_Landmarks_` prefab)...
+     * Adjust so the number of children matches MapTestPlaceHolders, TargetObjects, and TargetLocations
+          * If your environment has less than 8 targets, remove children (beginning with the last child) until 
+            there are the same number of children as TargetObjects and/or TargetLocations
+          * If your environment has more than 8 targets, duplicate the last child and adjust it's transform to 
+            be consistent with the other children. Repeat until there are the same number of children as 
+            TargetObjects and/or TargetLocations
+     * Ensure that each of these gameObjects are outside the environment and the view of any cameras
