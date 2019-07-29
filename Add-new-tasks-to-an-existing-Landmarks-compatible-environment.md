@@ -1,3 +1,5 @@
+## Objective: Recreate the demo_SimpleSample_50x50.unity scene by adding tasks to the SimpleSample_50x50.unity scene
+
 1.  From the Unity Editor, open Assets/Landmarks/Scenes/SimpleSample_50x50.unity 
 
 2.  In the hierarchy, expand the parent GameObjects so the `Tasks` GameObject is visible (`_Landmarks_/LM_Experiment/LM_Timeline/Tasks`).
