@@ -90,19 +90,16 @@
 
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_GreenCylinder` material onto the `Green Cylinder` GameObject in the hierarchy.
 
-     * **NOTE:** Using the transforms provided, the target objects will appear far outside the environment in the Scene view. This is because the parent Transform, `TargetObjects`, has a z-value position of 600, which places any objects effectively 600m from the origin in world space. This is because Landmarks places the targets as part of its initialization procedure, allowing for random placement of targets at specified target locations, if desired)
+     * **To randomly populate targets at startup: ** Use the transforms provided, above, and move on to the next step.
+     * **To persistent startup locations for each target: ** Adjust the transform so that each target object is at the desired location, and skip step 7. The target objects will not be moved at startup.
 
-7.  Specify the possible locations for target objects within the environment (random assignment of target locations to target objects, if desired). You may create as many starting locations as you need, provided that there are _at least_ as many child objects of `TargetObjects` as there are in `TargetLocations`. NOTE: Landmarks does allow for there to be _more_ child objects of `TargetObjects` than there are in `TargetLocations`. This allows users to sample a subset of targets from a larger collection.  
+7.  Specify the possible locations for target objects within the environment (for random population of targets at startup only). 
+     * **NOTE: ** There may be _more_ child objects of `TargetObjects` than of `TargetLocations,' but the reverse is not true. 
 
      * Right click on the `TargetLocations` GameObject and select "Create Empty". Repeat this process two more times so that there are three children of `TargetLocations`. Rename these GameObjects, "Target01", "Target02", and "Target03", respectively. Use the following values for the Transform component of each object.
 ![](https://i.imgur.com/wx1Zi6X.png) ![](https://i.imgur.com/S7R2Liv.png) ![](https://i.imgur.com/4Xeluvx.png)
 
-8.  Create a row of placeholder objects (Facilitates any task where target objects are removed from the environment and placed outside it, such as `TASK_Mappit`)
-
-     * Right click on the `MapTestPlaceHolders` GameObject and select "Create Empty". Repeat this process two more times so that there are three children of `MapTestPlaceHolders` (one for each child of `TargetObjects`). Rename these GameObjects, "PlaceHolder01", "PlaceHolder02", and "PlaceHolder03", respectively. Use the following values for the Transform component of each object.
-![](https://i.imgur.com/fPemOXQ.png) ![](https://i.imgur.com/yclqQCH.png) ![](https://i.imgur.com/uTZlCY5.png)
-
-9.  Specify locations in the environment where the player will be spawned (i.e., starting locations)
+8.  Specify locations in the environment where the player will be spawned (i.e., starting locations)
 
      * Right click on the `NavigationStartingLocations` GameObject and select "Create Empty". Repeat this process two more times so that there are three children of `NavigationStartingLocations` (one for each child of `TargetObjects`). Rename these GameObjects, "StartLoc01", "StartLoc02", and "StartLoc03", respectively. Use the following values for the Transform component of each object.
 ![](https://i.imgur.com/axwKEpS.png) ![](https://i.imgur.com/0xVaIWk.png) ![](https://i.imgur.com/znC1ZF3.png)
