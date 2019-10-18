@@ -9,7 +9,7 @@
 3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
 ![](https://i.imgur.com/wafSPEg.png)
 
-4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children (NOTE: MapTestPlaceHolders is no longer used).
+4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children. **Note:** MapTestPlaceHolders is no longer used.
 ![](https://i.imgur.com/ZuYkHXj.png)
 
 5.  Populate the environment with filler props
