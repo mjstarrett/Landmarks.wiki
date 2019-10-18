@@ -9,7 +9,7 @@
 3.  Drag and drop the `_Landmarks_` prefab (Assets/Landmarks/Prefabs/) into the hierarchy
 ![](https://i.imgur.com/wafSPEg.png)
 
-4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children
+4.  Locate the `LM_Environment` GameObject, a child of our new `_Landmarks_` GameObject, and expand it to view children (NOTE: MapTestPlaceHolders is no longer used).
 ![](https://i.imgur.com/ZuYkHXj.png)
 
 5.  Populate the environment with filler props
@@ -90,11 +90,11 @@
 
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_GreenCylinder` material onto the `Green Cylinder` GameObject in the hierarchy.
 
-     * **To randomly populate targets at startup: ** Use the transforms provided, above, and move on to the next step.
-     * **To persistent startup locations for each target: ** Adjust the transform so that each target object is at the desired location, and skip step 7. The target objects will not be moved at startup.
+     * **To randomly populate targets at startup:** Use the transforms provided above, set the TargetObjects parent GameObject's transform to be outside the environment (x: 0, y: 0, z: 700), and move on to the next step.
+     * **To persistent startup locations for each target:** Adjust the transform so that each target object is at the desired location (e.g., the ones shown for the TargetLocations in step 7) and skip step 7 (i.e., do not create any child objects of TargetLocations).
 
 7.  Specify the possible locations for target objects within the environment (for random population of targets at startup only). 
-     * **NOTE: ** There may be _more_ child objects of `TargetObjects` than of `TargetLocations,' but the reverse is not true. 
+     * **NOTE:** There may be _more_ child objects of `TargetObjects` than of `TargetLocations,' but the reverse is not allowed (i.e., # of child objects in TargetObjects >= # of child objects in TargetLocations). 
 
      * Right click on the `TargetLocations` GameObject and select "Create Empty". Repeat this process two more times so that there are three children of `TargetLocations`. Rename these GameObjects, "Target01", "Target02", and "Target03", respectively. Use the following values for the Transform component of each object.
 ![](https://i.imgur.com/wx1Zi6X.png) ![](https://i.imgur.com/S7R2Liv.png) ![](https://i.imgur.com/4Xeluvx.png)
