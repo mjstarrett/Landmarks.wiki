@@ -1,3 +1,6 @@
+Watch the Video Tutorial (click to open or right-click and open in a new tab/window):
+[![Alt Text Here](http://i3.ytimg.com/vi/a_kxNvK_A2Q/maxresdefault.jpg)](https://www.youtube.com/watch?v=a_kxNvK_A2Q&list=PLgdzQrR7Jr8U6y5Fl2MXlwxexYjHYJ-fu&index=7&t=0s "Getting Started with Landmarks: 06_CreateAnExperiment")
+
 ## Objective: Recreate the demo_SimpleSample_50x50.unity scene by adding tasks to the SimpleSample_50x50.unity scene
 
 1.  From the Unity Editor, open Assets/Landmarks/Scenes/SimpleSample_50x50.unity 
