@@ -9,18 +9,16 @@ Over the course of my PhD, I have had to devote a substantial amount of time to 
 * Landmarks is licensed under the GNU General Public License v3.0
 
 * Free packages used in Landmarks
-     * VRTK 3.3 (github fork for SteamVR 2.0 compatibility)
-          * https://github.com/WildStyle69/SteamVR_Unity_Toolkit
-          * Note: VRTK 4.0 is in beta and should support SteamVR 2.0
+     * VRTK (https://github.com/WildStyle69/SteamVR_Unity_Toolkit)
+     * AzureSamples (https://github.com/BrianPeek/AzureSDKs-Unity)
+     * ArrayPrefs2 (http://wiki.unity3d.com/index.php/ArrayPrefs2#C.23_-_PlayerPrefsX.cs)
      * Unity Asset Store (Free Assets)
-          * SteamVR version 2.0          
-          * Standard Assets
-          * Oculus Integration
-          * Text Mesh Pro
-          * VR Samples
-          * Low Poly Office Props - LITE
-          * Prototype Materials Pack
-          * Realistic Furniture and Interior Props Pack
-          * Ultimate Materials Lite
-     * ArrayPrefs2
-          * http://wiki.unity3d.com/index.php/ArrayPrefs2#C.23_-_PlayerPrefsX.cs
+          * Nice Materials Pack 2 (Çağlayan Karagözler)
+          * Prototype Materials Pack (Burak Taban)
+          * Realistic Furniture and Interior Props Pack (Tired Publisher)
+          * Standard Assets (Unity Technologies)
+          * Snow Mountain (Svchost74)
+          * Text Mesh Pro (Unity builtin)
+          * SteamVR Plugin(Valve Corporation)    
+          * Oculus Integration (Oculus)
+          * VR Samples (Unity Technologies)
