@@ -19,10 +19,9 @@
 ## Other tutorials for getting started with Landmarks
 • [Open a functional Navigation Experiment](https://github.com/mjstarrett/Landmarks/wiki/Open-a-functional-Navigation-Experiment)
 
-• [Add new tasks to an existing Landmarks-compatible environment](https://github.com/mjstarrett/Landmarks/wiki/Add-new-tasks-to-an-existing-Landmarks-compatible-environment)
-
 • [Create a Landmarks-compatible Environment from scratch](https://github.com/mjstarrett/Landmarks/wiki/Create-a-Landmarks-compatible-Environment-from-scratch)
 
+• [Add new tasks to an existing Landmarks-compatible environment](https://github.com/mjstarrett/Landmarks/wiki/Add-new-tasks-to-an-existing-Landmarks-compatible-environment)
 
 ***
 
