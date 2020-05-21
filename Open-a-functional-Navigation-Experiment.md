@@ -1,3 +1,5 @@
+[![Click to open or right-click and open in a new tab/window](http://i3.ytimg.com/vi/i-8EgK6aoKs/maxresdefault.jpg)](https://www.youtube.com/watch?v=i-8EgK6aoKs&list=PLgdzQrR7Jr8U6y5Fl2MXlwxexYjHYJ-fu&index=4&t=0s "Getting Started With Landmarks: 03_DemoExperiment")
+
 ## Objective: Open and run the demo_SimpleSample_50x50.unity scene
 
 1.  From the Unity Editor, use the Project window to open Assets/Landmarks/Scenes/demo/demo_SimpleSample_50x50.unity 
