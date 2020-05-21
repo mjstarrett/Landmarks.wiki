@@ -1,3 +1,11 @@
+Watch Video Tutorials
+
+Create a new environment from scratch (click to open or right-click and open in a new tab/window):
+[![Alt Text Here](http://i3.ytimg.com/vi/H7ZXAsrVFSs/maxresdefault.jpg)](https://www.youtube.com/watch?v=H7ZXAsrVFSs&list=PLgdzQrR7Jr8U6y5Fl2MXlwxexYjHYJ-fu&index=5&t=23s "Getting Started with Landmarks: 04_CreateAnEnvironment")
+-Or- 
+Video Tutorial (click to open or right-click and open in a new tab/window):
+[![Alt Text Here](http://i3.ytimg.com/vi/oaAvjVLntMA/maxresdefault.jpg)](https://www.youtube.com/watch?v=oaAvjVLntMA&list=PLgdzQrR7Jr8U6y5Fl2MXlwxexYjHYJ-fu&index=6&t=0s "Getting Started with Landmarks: 05_UsingAnExistingEnvironment")
+
 ## Objective: Recreate the SimpleSample_50x50.unity scene from a New Scene using only the Unity Editor
 
 1.  From the Unity editor window, select File > New Scene
