@@ -21,4 +21,3 @@ Over the course of my PhD, I have had to devote a substantial amount of time to 
           * Text Mesh Pro (Unity builtin)
           * SteamVR Plugin(Valve Corporation)    
           * Oculus Integration (Oculus)
-          * VR Samples (Unity Technologies)
