@@ -22,9 +22,10 @@ Over the course of my PhD, I have had to devote a substantial amount of time to 
           * SteamVR Plugin(Valve Corporation)    
           * Oculus Integration (Oculus)
 * Proprietary packages supported by (compatible with) Landmarks - code available upon request
-     * CybSDK (Cyberith GmbH)
-     * KATVR SDK (KatVR)
-     * TobiiPro (Tobii Pro)
+     * CybSDK (Cyberith GmbH, https://www.cyberith.com/)
+     * KATVR SDK (KatVR, https://www.kat-vr.com)
+     * TobiiPro (Tobii Pro, https://www.tobiipro.com/)
+     * BrainAmp compatible EEG products (BrainProducts GmbH, https://www.brainproducts.com/)
      * Unity Asset Store (Paid Assets)
           * Isometric Stores (My Unity Dream, https://connect.unity.com/u/seyyed-hamed-mahmoodzade)
           * Low Poly Buildings City (A3D, https://www.artstation.com/a3d)
