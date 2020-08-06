@@ -21,3 +21,12 @@ Over the course of my PhD, I have had to devote a substantial amount of time to 
           * Text Mesh Pro (Unity builtin)
           * SteamVR Plugin(Valve Corporation)    
           * Oculus Integration (Oculus)
+* Proprietary packages supported by (compatible with) Landmarks - code available upon request
+     * CybSDK (Cyberith GmbH)
+     * KATVR SDK (KatVR)
+     * TobiiPro (Tobii Pro)
+     * Unity Asset Store (Paid Assets)
+          * Isometric Stores (My Unity Dream, https://connect.unity.com/u/seyyed-hamed-mahmoodzade)
+          * Low Poly Buildings City (A3D, https://www.artstation.com/a3d)
+          * SimplePoly Buildings - Low Poly Assets (VenCreations, https://www.vencreations.com/)
+          * SimplePoly City - Low Poly Assets (VenCreations, https://www.vencreations.com/)
