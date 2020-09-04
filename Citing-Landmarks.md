@@ -1,10 +1,8 @@
 # Citing Landmarks
 
-#### Thank you for using Landmarks. A manuscript overviewing the package is currently under review. In the meantime, if you use Landmarks, please cite this repository using the assigned DOI. Examples of how to cite Landmarks in-text as well as in the reference list are shown below in APA (6th edition) format.
+#### Thank you for using Landmarks. A manuscript overviewing the package is currently in press at Behavior Research Methods (APA 7th citation below). 
 
-... "The experiment and virtual environment were built in Unity 3D (Unity Technologies ApS, San Francisco, CA) using the Landmarks virtual reality navigation package (Starrett, et al., 2019)."
+Starrett, M. J., McAvan, A. S., Huffman, D. J., Stokes, J. D., Kyle, C. T., Smuda, D. N., Kolarik, B. S., Laczko, J., & Ekstrom A. D. (in press). Landmarks: A solution for spatial navigation and memory experiments in virtual reality. Behavior Research Methods.
 
-
-Starrett, M. J., McAvan, A. S., Huffman, D. J., Stokes, J. D., Kyle, C. T., Smuda, D. N., Kolarik, B. S., Laczko, J., & Ekstrom A. D. (2019). Landmarks. Github repository, https://github.com/mjstarrett/Landmarks. [![DOI](https://zenodo.org/badge/179758739.svg)](https://zenodo.org/badge/latestdoi/179758739)
-
-
+####You can view the accepted manuscript using the following link:
+http://humanspatialcognitionlab.org/wp-content/uploads/2020/09/starrett-etAl_behavResMethods_acceptedMS.pdf
