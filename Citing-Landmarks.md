@@ -4,5 +4,5 @@
 
 Starrett, M. J., McAvan, A. S., Huffman, D. J., Stokes, J. D., Kyle, C. T., Smuda, D. N., Kolarik, B. S., Laczko, J., & Ekstrom A. D. (in press). Landmarks: A solution for spatial navigation and memory experiments in virtual reality. Behavior Research Methods.
 
-####You can view the accepted manuscript using the following link:
+#### You can view the accepted manuscript using the following link:
 http://humanspatialcognitionlab.org/wp-content/uploads/2020/09/starrett-etAl_behavResMethods_acceptedMS.pdf
