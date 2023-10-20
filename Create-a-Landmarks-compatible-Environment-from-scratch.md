@@ -99,7 +99,7 @@ Video Tutorial (click to open or right-click and open in a new tab/window):
           * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_GreenCylinder` material onto the `Green Cylinder` GameObject in the hierarchy.
 
      * **To randomly populate targets at startup:** Use the transforms provided above, set the TargetObjects parent GameObject's transform to be outside the environment (x: 0, y: 0, z: 700), and move on to the next step.
-     * **To persistent startup locations for each target:** Adjust the transform so that each target object is at the desired location (e.g., the ones shown for the TargetLocations in step 7) and skip step 7 (i.e., do not create any child objects of TargetLocations).
+     * **To set persistent startup locations for each target:** Adjust the transform so that each target object is at the desired location (e.g., the ones shown for the TargetLocations in step 7) and skip step 7 (i.e., do not create any child objects of TargetLocations).
 
 7.  Specify the possible locations for target objects within the environment (for random population of targets at startup only). 
      * **NOTE:** There may be _more_ child objects of `TargetObjects` than of `TargetLocations,' but the reverse is not allowed (i.e., # of child objects in TargetObjects >= # of child objects in TargetLocations). 
