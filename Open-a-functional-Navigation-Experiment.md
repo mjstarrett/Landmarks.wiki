@@ -12,5 +12,5 @@ Video Tutorial (click to open or right-click and open in a new tab/window):
 3.  Click the "Play" button in the Unity editor window and play the game. The experiment will include a welcome message, a target-learning phase (LearnTargets), navigation to each target in a random order, and an ending message. You have just completed a simple navigation experiment. 
 ![](https://i.imgur.com/KnE6xdg.png) 
 
-4.  The data from sessions run in the Editor will be saved in the project folder under /data/tmp/test.log (note this file will be overwritten each time the scene is played from the editor window).
+4.  The data from sessions run in the Editor will be saved in the project folder somewhere within the data folder (e.g., './data/tmp/test.log') or the 'editor-data' folder (e.g., './editor-data/test.log') (note this file will be overwritten each time the scene is played from the editor window).
 ![](https://i.imgur.com/XuJFX0e.png)
