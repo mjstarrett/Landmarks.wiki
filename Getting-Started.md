@@ -8,7 +8,7 @@
      * For more information on using Landmarks with Git, watch the video below (click or right-click and open in a new tab/window):
        [![Image AltText](http://i3.ytimg.com/vi/ouYH8vgz2O0/maxresdefault.jpg)](https://www.youtube.com/watch?v=ouYH8vgz2O0&list=PLgdzQrR7Jr8U6y5Fl2MXlwxexYjHYJ-fu&index=3&t=9s "Getting Started With Landmarks: 02_BasicGit")
 
-2. Open the project in Unity. I do my best to stay up-to-date in using the most recent LTS release of Unity from the previous calendar year (e.g., in May of 2019 Landmarks used Unity2018.4.1f1 (LTS)). I recommend downloading UnityHub to manage versions ([getting started with UnityHub](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html))
+2. Open the project in Unity. I do my best to stay up-to-date in using the most recent LTS release of Unity from the previous calendar year (e.g., in May of 2019 Landmarks used Unity2018.4.1f1 (LTS)). I recommend downloading UnityHub to manage versions.
 
 3. That's it! Play around in the prebuilt demo scene (Assets/Landmarks/Scenes/demo/demo_SimpleSample_50x50.unity) to get familiar with Landmarks and see a configured and functioning simple navigation experiment, or follow one of the tutorials below to learn how to add new tasks to an existing Landmarks-compatible environment (Assets/Landmarks/Scenes/SimpleSample_50x50.unity) or create your own new Landmarks-compatible scene from scratch using the `_Landmarks_` unity prefab (Assets/Landmarks/Prefabs).
 
