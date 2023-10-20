@@ -21,7 +21,7 @@ Video Tutorial (click to open or right-click and open in a new tab/window):
 ![](https://i.imgur.com/ZuYkHXj.png)
 
 5.  Populate the environment with filler props
-     * Click on the existing `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
+     * Right-click on the existing `filler_props` GameObject. Select "Create Empty" and rename this new child of `filler_props` to "NonTargetProps"
 ![](https://i.imgur.com/TZgNAK0.png)
 
           * Right click our new `NonTargetProps` GameObject and select "3D Object > Cube"
@@ -36,7 +36,7 @@ Video Tutorial (click to open or right-click and open in a new tab/window):
           * In the inspector, under Transform, set the Position of each cube GameObject (functionally, these GameObjects can be located anywhere in the environment)
 ![](https://i.imgur.com/Clul3D5.png) ![](https://i.imgur.com/qN7yPRG.png) ![](https://i.imgur.com/tPXHePc.png) ![](https://i.imgur.com/Ulg0Sox.png) ![](https://i.imgur.com/BYck1i0.png)
 
-          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the SimpleSample_Pillar material onto each cube that we just created
+          * In the project window, navigate to the material you want to apply then drag and drop it onto each cube that we just created
 
      * Right click the `filler_props` GameObject. Select "Create Empty" and rename this new child of filler_props to "Walls"
 
@@ -45,35 +45,35 @@ Video Tutorial (click to open or right-click and open in a new tab/window):
                * In the inspector window, set the values for the Transform component of the `C` GameObject
 ![](https://i.imgur.com/3tqmm5k.png)
 
-               * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_CyanWall` material onto the GameObject that we just created
+               * In the project window, navigate to the material you want to apply then drag and drop it onto the GameObject that we just created
 
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "M"
 
                * In the inspector window, set the values for the Transform component of the `M` GameObject
 ![](https://i.imgur.com/BLjrpAA.png)
 
-               * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MagentaWall` material onto the GameObject that we just created
+               * In the project window, navigate to the material you want to apply then drag and drop it onto the GameObject that we just created
 
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "Y"
 
                * In the inspector window, set the values for the Transform component of the `Y` GameObject
 ![](https://i.imgur.com/u9mwHbw.png)
 
-               * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_YellowWall` material onto the GameObject that we just created
+               * In the project window, navigate to the material you want to apply then drag and drop it onto the GameObject that we just created
 
           * Right click the Walls GameObject again, select "3D Object > Cube", and change the name of this GameObject to "K"
 
                * In the inspector window, set the values for the Transform component of the `K` GameObject
 ![](https://i.imgur.com/zsCwjUL.png)
 
-               * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlackWall` material onto the GameObject that we just created
+               * In the project window, navigate to the material you want to apply then drag and drop it onto the GameObject that we just created
 
      * Right click the filler_props GameObject. Select "3D Object > Cube" and rename this new child of `filler_props` to "terrain"
 
           * In the inspector window, set the values for the Transform component of the `terrain` GameObject
 ![](https://i.imgur.com/SMv20qN.png)
 
-          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_MarbleFloor` material onto the terrain GameObject we just created.
+          * In the project window, navigate to the material you want to apply then drag and drop it onto the terrain GameObject we just created.
 
 6.  Create target objects for navigation and other tasks
 
@@ -82,21 +82,21 @@ Video Tutorial (click to open or right-click and open in a new tab/window):
           * In the inspector window, set the values for the Transform component of the `Red Sphere` GameObject
 ![](https://i.imgur.com/AkZWjfE.png)
 
-          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_RedSphere` material onto the `Red Sphere` GameObject in the hierarchy.
+          * In the project window, navigate to the material you want to apply then drag and drop it onto the `Red Sphere` GameObject in the hierarchy.
 
      * Right-click on the existing `TargetObjects` GameObject, select "3D Object > Capsule", and rename this new child "Blue Capsule"
 
           * In the inspector window, set the values for the Transform component of the `Blue Capsule` GameObject
 ![](https://i.imgur.com/WzCJlc0.png)
 
-          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_BlueCapsule` material onto the `Blue Capsule` GameObject in the hierarchy.
+          * In the project window, navigate to the material you want to apply then drag and drop it onto the `Blue Capsule` GameObject in the hierarchy.
 
      * Right-click on the existing `TargetObjects` GameObject, select "3D Object > Cylinder", and rename this new child "Green Cylinder"
 
           * In the inspector window, set the values for the Transform component of the `Green Cylinder` GameObject
 ![](https://i.imgur.com/s1DhGms.png)
 
-          * In the project window, navigate to Assets/Landmarks/Materials/ then drag and drop the `SimpleSample_GreenCylinder` material onto the `Green Cylinder` GameObject in the hierarchy.
+          * In the project window, navigate to the material you want to apply then drag and drop it onto the `Green Cylinder` GameObject in the hierarchy.
 
      * **To randomly populate targets at startup:** Use the transforms provided above, set the TargetObjects parent GameObject's transform to be outside the environment (x: 0, y: 0, z: 700), and move on to the next step.
      * **To set persistent startup locations for each target:** Adjust the transform so that each target object is at the desired location (e.g., the ones shown for the TargetLocations in step 7) and skip step 7 (i.e., do not create any child objects of TargetLocations).
